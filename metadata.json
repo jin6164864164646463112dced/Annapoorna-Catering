@@ -1,0 +1,6 @@
+{
+  "name": "Annapoorna Catering Services — Chennai",
+  "description": "Mobile-first catering showcase and WhatsApp instant rate estimator for Annapoorna Catering Services in Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
